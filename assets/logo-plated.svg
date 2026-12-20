@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<rect x="0" y="0" width="512" height="512" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26.52 11.65 244.94 244.94" x="46" y="46" width="420" height="420">
+
+  <defs>
+    <mask id="icon-cutout" maskUnits="userSpaceOnUse" x="-26.52" y="11.65" width="512" height="512" style="mask-type:luminance">
+      <rect x="-26.52" y="11.65" width="512" height="512" fill="#fff"/>
+      <g transform="translate(95.95 134.12) rotate(0)">
+        <svg x="-110.47" y="-110.47" width="220.94" height="220.94" viewBox="0 23.65 191.9 220.94" preserveAspectRatio="xMidYMid meet" fill="#000" stroke="#000" color="#000">
+          <g fill="#000" stroke="none">
+  <path d="M56.29,173.78l-43.92-43.93c-7.70-7.70-10.95-16.93-11.99-25.47-1.77-14.37,2.79-28.74,11.82-40.07,12.70-15.92,29.91-28.17,49.75-34.90,11.00-3.74,22.83-5.76,35.13-5.76,30.28,0,57.65,12.29,77.24,32.09"/>
+  <path d="M56.29,173.78l-38.72,38.71c19.59,19.81,46.96,32.10,77.24,32.10,12.30,0,24.13-2.03,35.13-5.76,19.84-6.73,37.06-18.99,49.76-34.91,9.02-11.33,13.58-25.69,11.81-40.06-1.03-8.54-4.28-17.77-11.98-25.47l-43.93-43.93"/>
+</g>
+<g fill="#fff" stroke="none" transform="matrix(0.992739 0 0 0.992989 0.001693 -0.022949)">
+  <path d="M105.99,118.73c-.04,5.17-4.27,9.32-9.44,9.27-5.17-.05-9.32-4.28-9.27-9.45.05-5.17,4.28-9.31,9.45-9.26,5.16.05,9.31,4.27,9.26,9.44Z"/>
+  <path d="M175.58,56.14l-39,39.01-18.38,18.37c-3.39-14.01-11.07-26.33-21.55-35.51-14.24,12.48-23.32,30.74-23.51,51.16-.04,4.24.3,8.38.99,12.41l-11.49,10.06v17.47l-5.93,5.93-44.25-44.25c-7.75-7.76-11.02-17.05-12.08-25.64-1.77-14.48,2.82-28.95,11.92-40.36,12.79-16.04,30.13-28.38,50.1-35.15,11.1-3.77,23-5.81,35.39-5.81,30.51,0,58.07,12.38,77.8,32.32Z"/>
+  <path d="M192.91,165.04c-1.05-8.59-4.32-17.9-12.08-25.65l-44.25-44.24-18.38,18.38c1.23,5.02,1.9,10.25,1.95,15.63.04,4.24-.3,8.38-1,12.41l11.49,10.06v29.15l-18.69-18.33-2.4,4.09h-25.84l-2.39-4.09-18.7,18.33v-11.68l-5.93,5.93-39,39c19.73,19.94,47.3,32.32,77.8,32.32,12.4,0,24.3-2.03,35.39-5.8,19.98-6.77,37.32-19.12,50.11-35.15,9.1-11.41,13.68-25.89,11.91-40.36ZM104.54,186.91l-3.89-1.9c-.77,6.51-4.01,14.13-4.01,14.13,0,0-3.24-7.62-4.01-14.13l-3.89,1.9s-3.23-8.93-1.51-15.45h18.8c1.72,6.52-1.5,15.45-1.5,15.45Z"/>
+</g>
+        </svg>
+      </g>
+    </mask>
+  </defs>
+
+  <defs>
+    <linearGradient id="simply-s-primary-top-gradient" x1="50.83" y1="9.89" x2="182.94" y2="272.6" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1950de"/>
+      <stop offset="0.37" stop-color="#d38edf"/>
+      <stop offset="0.7" stop-color="#ff6156"/>
+      <stop offset="1" stop-color="#ff9e24"/>
+    </linearGradient>
+    <linearGradient id="simply-s-primary-bottom-gradient" x1="24.87" y1="31.31" x2="148.11" y2="268.73" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1950de"/>
+      <stop offset="0.37" stop-color="#d38edf"/>
+      <stop offset="0.65" stop-color="#ff6156"/>
+      <stop offset="0.89" stop-color="#ff9e24"/>
+    </linearGradient>
+    <linearGradient id="simply-s-secondary-left-gradient" x1="75.22" y1="232.42" x2="24.28" y2="19.58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1950de"/>
+      <stop offset="0.3" stop-color="#d38edf"/>
+      <stop offset="0.61" stop-color="#ff6156"/>
+      <stop offset="0.9" stop-color="#ff9e24"/>
+    </linearGradient>
+    <linearGradient id="simply-s-secondary-right-gradient" x1="178.05" y1="243.22" x2="118.76" y2="87.39" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1950de"/>
+      <stop offset="0.46" stop-color="#d38edf"/>
+      <stop offset="0.8" stop-color="#ff6156"/>
+      <stop offset="1" stop-color="#ff9e24"/>
+    </linearGradient>
+    <linearGradient id="simply-line-gradient" x1="266.09" y1="163.24" x2="722.61" y2="163.24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1950de"/>
+      <stop offset="0.37" stop-color="#d38edf"/>
+      <stop offset="0.7" stop-color="#ff6156"/>
+      <stop offset="1" stop-color="#ff9e24"/>
+    </linearGradient>
+  </defs>
+  <g id="Simply-S">
+    <g mask="url(#icon-cutout)">
+      <path d="M56.29,173.78l-43.92-43.93c-7.70-7.70-10.95-16.93-11.99-25.47-1.77-14.37,2.79-28.74,11.82-40.07,12.70-15.92,29.91-28.17,49.75-34.90,11.00-3.74,22.83-5.76,35.13-5.76,30.28,0,57.65,12.29,77.24,32.09" fill="url(#simply-s-primary-top-gradient)"/>
+      <path d="M56.29,173.78l-38.72,38.71c19.59,19.81,46.96,32.10,77.24,32.10,12.30,0,24.13-2.03,35.13-5.76,19.84-6.73,37.06-18.99,49.76-34.91,9.02-11.33,13.58-25.69,11.81-40.06-1.03-8.54-4.28-17.77-11.98-25.47l-43.93-43.93" fill="url(#simply-s-primary-bottom-gradient)"/>
+    </g>
+    <path d="M95.94,134.12l-39.65,39.66-43.93-43.93c-7.70-7.70-10.95-16.93-11.99-25.47-1.76-14.37,2.79-28.74,11.82-40.07,12.70-15.92,29.91-28.18,49.75-34.91h0s-50.78,29.23-5.88,64.83l39.88,39.88Z" fill="url(#simply-s-secondary-left-gradient)"/>
+    <path d="M95.95,134.12l39.65-39.66,43.93,43.93c7.70,7.70,10.95,16.93,11.99,25.47,1.76,14.37-2.79,28.74-11.82,40.07-12.70,15.92-29.91,28.18-49.75,34.91h0s50.78-29.23,5.88-64.83l-39.88-39.88Z" fill="url(#simply-s-secondary-right-gradient)"/>
+  </g>
+</svg>
+</svg>
